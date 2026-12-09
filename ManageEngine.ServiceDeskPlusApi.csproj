@@ -9,12 +9,12 @@
     <Authors>grenudi</Authors>
     <Company>Softline</Company>
     <Description>Manage Engine Service Desk Plus REST API class library</Description>
-    <Copyright>MIT</Copyright>
+    <Copyright>Copyright (C) 2026 grenudi</Copyright>
     <PackageProjectUrl>https://github.com/m-e-hers/ServiceDeskPlusApi.net</PackageProjectUrl>
     <PackageIcon>png-clipart-green-logo-design-text-logo-thumbnail.png</PackageIcon>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
-    <PackageLicenseFile>MIT-LICENSE.txt</PackageLicenseFile>
+    <PackageLicenseExpression>0BSD</PackageLicenseExpression>
     <RepositoryType>github</RepositoryType>
     <PackageTags>Manage Engine; ManageEngine; Service Desk Plus; ServiceDeskPlus; ServiceDeskPlusApi; sdpapi; REST API; class library</PackageTags>
     <GenerateDocumentationFile>True</GenerateDocumentationFile>
@@ -34,7 +34,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <None Update="MIT-LICENSE.txt">
+    <None Update="LICENSE">
       <Pack>True</Pack>
       <PackagePath>\</PackagePath>
     </None>
